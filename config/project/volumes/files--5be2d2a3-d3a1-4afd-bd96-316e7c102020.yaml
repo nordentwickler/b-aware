@@ -37,6 +37,7 @@ fieldLayouts:
 fs: files
 handle: files
 name: Dateien
+propagationMethod: all
 sortOrder: 2
 titleTranslationKeyFormat: null
 titleTranslationMethod: site

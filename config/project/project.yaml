@@ -1,4 +1,4 @@
-dateModified: 1793134540
+dateModified: 1796914328
 elementSources:
   craft\elements\Entry:
     -
@@ -110,10 +110,6 @@ plugins:
     edition: standard
     enabled: true
     schemaVersion: 5.6.0.0
-  contact-form:
-    edition: standard
-    enabled: true
-    schemaVersion: 1.0.0
   elements-panel:
     edition: standard
     enabled: true
@@ -122,7 +118,7 @@ plugins:
     edition: standard
     enabled: true
     licenseKey: UZUCKJ5X2R7XOMBIDIO14YM9
-    schemaVersion: 4.0.86
+    schemaVersion: 4.0.120
     settings:
       ajaxTimeout: 10
       alertEmails: null
@@ -296,7 +292,7 @@ system:
   live: true
   name: 'b-aware Kollektiv'
   retryDuration: null
-  schemaVersion: 5.11.0.2
+  schemaVersion: 5.12.0.2
   timeZone: America/Los_Angeles
 users:
   allowPublicRegistration: false
