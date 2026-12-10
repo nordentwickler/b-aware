@@ -60,6 +60,7 @@ fieldLayouts:
 fs: images
 handle: images
 name: Bilder
+propagationMethod: all
 sortOrder: 1
 titleTranslationKeyFormat: null
 titleTranslationMethod: site
