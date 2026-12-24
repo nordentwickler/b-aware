@@ -11237,17 +11237,17 @@
         },
         {
             "name": "webhubworks/panoptikum-cell",
-            "version": "1.23.0",
+            "version": "1.23.4",
             "source": {
                 "type": "git",
                 "url": "git@github.com:webhubworks/panoptikum-cell.git",
-                "reference": "b0d265fa5f6ca731dd1e1af76146984221d89fc2"
+                "reference": "5bfd7aa6e3a72f4a20205efc2259c9088c2b4212"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://packages.webhub.de/dist/webhubworks/panoptikum-cell/webhubworks-panoptikum-cell-b0d265fa5f6ca731dd1e1af76146984221d89fc2-zip-6ef189.zip",
-                "reference": "b0d265fa5f6ca731dd1e1af76146984221d89fc2",
-                "shasum": "ff43c5f1857c51c7aa5093b0fd1114a5788129a6"
+                "url": "https://packages.webhub.de/dist/webhubworks/panoptikum-cell/webhubworks-panoptikum-cell-5bfd7aa6e3a72f4a20205efc2259c9088c2b4212-zip-1ba8eb.zip",
+                "reference": "5bfd7aa6e3a72f4a20205efc2259c9088c2b4212",
+                "shasum": "13c290b202ee6aae27f33c525f294e168964d991"
             },
             "require": {
                 "ext-json": "*",
@@ -11303,7 +11303,7 @@
                 "webhubworks"
             ],
             "support": {
-                "source": "https://github.com/webhubworks/panoptikum-cell/tree/1.23.0",
+                "source": "https://github.com/webhubworks/panoptikum-cell/tree/1.23.4",
                 "issues": "https://github.com/webhubworks/panoptikum-cell/issues"
             },
             "funding": [
@@ -11312,7 +11312,7 @@
                     "url": "https://github.com/webhubworks"
                 }
             ],
-            "time": "2026-12-13T07:11:11+00:00"
+            "time": "2026-12-16T20:04:49+00:00"
         },
         {
             "name": "webmozart/assert",
